@@ -5,6 +5,34 @@
   </head>
   <body>
 
+	  <p><b>1.0.3795</b> (2026-10-28)</p>
+
+	  <p><b><a href="https://www.youtube.com/watch?v=bbezFwZWtL4" target="_blank" rel="noopener noreferrer">Watch Overview Video</a></b></p>
+
+	  <p><b>Library Updates:</b></p>
+		<li><b>NEW Widget Content Export - Early Access:</b> Documoto Widgets now support exporting Books, Chapters, and Parts Pages directly to PDF. Export actions can be enabled independently for each content type through Widget configuration, allowing customers to introduce the functionality without changing existing Widgets.</li>
+		<li><b>Resolved issue:</b> Hotpoint links to Parts Pages outside the current Book could fail to appear in the Library, including when viewing standalone Parts Pages. These links now display and resolve correctly when permitted by the applicable tenant settings (enterprise-4431).</li>
+		<li><b>Resolved issue:</b> Printing PDF documents directly from the Library PDF Viewer could produce blurry or low-resolution output, reducing the readability of text and illustrations. PDF printing has been improved to preserve the original document quality, producing sharper and more legible results (enterprise-5200).</li>
+
+	  <p><b>Admin Center Updates:</b></p>
+		<li><b>Admin Center Banner – Clickable Links:</b> URLs included in the Admin Center Banner header or body are now automatically displayed as clickable hyperlinks. Links open in a new browser tab, making it easier for Admin users to access referenced resources without leaving Documoto.</li>
+		<li><b>Related Media – Bulk Removal and Ordering Enhancements:</b> Content Admins can now select multiple Related Media records using checkboxes and remove their relationships in a single action. The Related Media grid also provides dedicated drag handles and editable Display Order values for more precise ordering.</li>
+		<li><b>Resolved issue:</b> Product Page Bulk Imports could fail when imported identifiers differed from existing Product Page identifiers only by capitalization. Identifier matching is now handled consistently without regard to case, and duplicate-related errors provide more actionable feedback instead of failing the entire import (enterprise-5125).</li>
+		<li><b>Resolved issue:</b> Publishing a Parts Page from Page Builder could fail when an existing Part contained wholesale, retail, or discount pricing values set to <b>null</b>. Publishing now handles these pricing conditions reliably (enterprise-5115).</li>
+	  
+	  <li><b>DocuLift Updates:</b></li>
+		<li>→ <b>NEW Full-Page Illustration Extraction:</b> A new tenant-level <b>Use full PDF page as illustration</b> setting allows Publishers to preserve the entire source PDF page as the extracted illustration, including logos, text, borders, and other visual elements outside the detected illustration area. The setting is disabled by default, and Publishers can continue to crop extracted illustrations manually when needed.</li>
+		<li>→ <b>Part Number Code Mapping:</b> Publishers can now configure source Part Number values that should be interpreted as the selected Default Part Number Code during PDF extraction. Matching accommodates common variations in capitalization, spacing, and punctuation, reducing the need for manual BOM corrections.</li>
+		<li>→ <b>Superseded Part Recognition:</b> DocuLift now recognizes extracted Part Numbers that have been superseded in Documoto and automatically associates BOM items with their active replacement Parts. When multiple replacements exist, each is included in the BOM. A supersession icon identifies affected rows and provides details about the replacement.</li>
+		<li>→ <b>Resolved issue:</b> Part supersession could fail when the original Part was referenced by a DocuLift Import. Supersession now handles these references without blocking the operation (enterprise-5099).</li>
+		<li>→ <b>Resolved issue:</b> Deleting a Tag previously used by a DocuLift Import could fail because of associated extraction records. Tag deletion now handles these references correctly (enterprise-5111).</li>
+		<li>→ <b>Resolved issue:</b> Certain PDFs containing large amounts of extracted page data could cause DocuLift Import Overview and page navigation requests to fail. Page retrieval has been improved to handle these cases more reliably (enterprise-5151).</li>
+
+	  <p><b><a href="https://documenter.getpostman.com/view/34649711/2sA3JJAPP7" target="_blank" rel="noopener noreferrer">REST API Updates:</a></b></p>
+		<li><b>NEW Headless Publisher Page Deletion Endpoint:</b> <b>DELETE /publisher/pages/v1/{id}</b> allows integration developers to delete an existing Page using its internal ID.</li>
+
+	  <br>
+
 	  <p><b>1.0.3783</b> (2026-10-07)</p>
 
 	  <p><b><a href="https://www.youtube.com/watch?v=hWdWB_CQFO8" target="_blank" rel="noopener noreferrer">Watch Overview Video</a></b></p>
