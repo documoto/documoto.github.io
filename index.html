@@ -5,6 +5,21 @@
   </head>
   <body>
 
+	  <p><b>VERSION</b> (RELEASE DATE)</p>
+
+	  <p><b>Library Updates:</b></p>
+		<li><b>Resolved issues:</b> Search terms matching only Document Media or Document Page metadata, such as translations or tags, were incorrectly carried into the Document Viewer. Search terms are now carried into the Document Viewer only when they match searchable document text, including when opening Document Pages from a Book's Table of Contents (enterprise-5090, enterprise-4241).</li>
+		<li><b>Resolved issues:</b> Pinned Filters could disappear when toggling the "Show only exact match" search option. Search behavior has been improved to preserve Pinned Filters, correctly restore all results when selecting View All Results, and clear previous search selections when returning to the Library Widget home page (enterprise-4759).</li>
+
+	  <p><b>Admin Center Updates:</b></p>
+		<li><b>NEW Publisher Content Audit Logging:</b> Documoto now records Publisher Admin actions for supported content creation, modification, deletion, and Part supersession operations. Logging also captures Draft Page publishing submissions and content publishing submissions initiated through Process Content. These records improve traceability by associating content actions with the Publisher Admin who initiated them. This enhancement establishes the foundation for publishing audit history and does not currently include a user-facing log viewer or field-level change history.</li>
+		<li><b>Resolved issue:</b> Order Status Notifications containing invalid recipient email addresses could be repeatedly processed, potentially delaying other notifications. Notification processing has been improved to prevent repeated delivery attempts for permanently invalid recipients while preserving delivery to valid recipients and retry behavior for temporary email delivery failures (enterprise-5224).</li>
+
+	  <p><b><a href="https://documenter.getpostman.com/view/34649711/2sA3JJAPP7" target="_blank" rel="noopener noreferrer">REST API Updates:</a></b></p>
+		<li><b>NEW Headless Publisher Part Where Used Endpoint:</b> <b>GET /publisher/parts/v1/{id}/where-used</b> endpoint returns a list of Book Media, Pages, and Product Pages where the specified Part is used, allowing Publishers to identify affected content when managing and updating Parts. Supports searching, sorting, filtering by content type and date ranges, localized translations, and pagination.</li>
+
+	  <br>
+
 	  <p><b>1.0.3814</b> (2026-11-18)</p>
 
 	  <p><b><a href="https://www.youtube.com/watch?v=NWboFbjCguY" target="_blank" rel="noopener noreferrer">Watch Overview Video</a></b></p>
